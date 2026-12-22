@@ -1,6 +1,5 @@
 -- file: 01-setup.sql
 -- đã kết nối dma_course bằng user dma; chưa có bảng public.hw13_products
--- nếu làm lại, xóa bảng rồi chạy file này
 
 -- core b: kiểm tra kết nối
 -- kết quả mong đợi: dma_course và dma
