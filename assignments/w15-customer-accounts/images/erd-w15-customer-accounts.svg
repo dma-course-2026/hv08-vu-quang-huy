@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" role="img" aria-labelledby="title desc">
+  <title id="title">ERD quản lý tài khoản khách hàng</title>
+  <desc id="desc">Một chi nhánh quản lý không hoặc nhiều khách hàng. Mỗi khách hàng thuộc đúng một chi nhánh và có thể có không hoặc nhiều tài khoản. Mỗi tài khoản thuộc đúng một khách hàng.</desc>
+  <rect width="1120" height="360" rx="22" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="24" y="44" font-size="24" font-weight="700">ERD · Quản lý tài khoản khách hàng</text>
+
+    <g stroke="#94a3b8" stroke-width="1.5">
+      <rect x="24" y="88" width="300" height="210" rx="12" fill="#fff"/>
+      <rect x="410" y="88" width="300" height="210" rx="12" fill="#fff"/>
+      <rect x="796" y="88" width="300" height="210" rx="12" fill="#fff"/>
+    </g>
+
+    <g font-size="18" font-weight="700" fill="#1e40af">
+      <text x="44" y="120">w15_homework.branch</text>
+      <text x="430" y="120">w15_homework.customer</text>
+      <text x="816" y="120">w15_homework.account</text>
+    </g>
+
+    <g font-size="15" fill="#475569">
+      <text x="44" y="147">Grain: một dòng mỗi chi nhánh</text>
+      <text x="430" y="147">Grain: một dòng mỗi khách hàng</text>
+      <text x="816" y="147">Grain: một dòng mỗi tài khoản</text>
+    </g>
+
+    <g font-size="15" fill="#0f172a">
+      <text x="44" y="188">PK · branch_id TEXT</text>
+      <text x="44" y="218">branch_name TEXT NOT NULL</text>
+
+      <text x="430" y="188">PK · customer_id TEXT</text>
+      <text x="430" y="218">customer_name TEXT NOT NULL</text>
+      <text x="430" y="248">FK · branch_id TEXT NOT NULL</text>
+
+      <text x="816" y="188">PK · account_id TEXT</text>
+      <text x="816" y="218">account_type TEXT NOT NULL</text>
+      <text x="816" y="248">FK · customer_id TEXT NOT NULL</text>
+    </g>
+
+    <g stroke="#64748b" stroke-width="2.5">
+      <path d="M324 210 H410"/>
+      <path d="M710 210 H796"/>
+    </g>
+
+    <g font-size="14" font-weight="700" text-anchor="middle" fill="#0f172a">
+      <text x="341" y="198">1</text>
+      <text x="393" y="198">0..N</text>
+      <text x="727" y="198">1</text>
+      <text x="779" y="198">0..N</text>
+    </g>
+
+    <g font-size="13" fill="#64748b" text-anchor="middle">
+      <text x="367" y="234">quản lý</text>
+      <text x="753" y="234">sở hữu</text>
+    </g>
+
+    <text x="24" y="334" font-size="14" fill="#475569">
+      Chi nhánh có thể chưa có khách hàng; khách hàng có thể chưa có tài khoản.
+    </text>
+  </g>
+</svg>
